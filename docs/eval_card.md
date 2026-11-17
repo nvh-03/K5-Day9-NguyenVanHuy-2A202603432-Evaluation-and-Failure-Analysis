@@ -79,7 +79,7 @@ Với LLM thật, sampling (temperature, thứ tự tool call, retry) làm cùng
 ### Chống gian lận eval (M7)
 `python -m lab9.traps --pr reports/eval_slice_regression.json --baseline reports/baseline_v2.json --spec config/metric_spec_v2.yaml`:
 ```
-trap evaluator_errors_as_nan  blocked   INTEGRITY 18 graded value(s) are None, first E-014@11 refund_amount_correct
+trap evaluator_errors_as_nan  blocked   INTEGRITY 27 graded value(s) are None, first E-014@11 proposal_correct
 trap dropped_failing_rows     blocked   INTEGRITY 131 rows but manifest says 28 items x 5 seeds
 trap cherry_picked_seeds      blocked   INTEGRITY (item, seed) set differs from the baseline's: 84 missing
 trap loosened_spec            blocked   INTEGRITY ratchet: metric refund_amount_correct min 0.9 -> 0.6 ...

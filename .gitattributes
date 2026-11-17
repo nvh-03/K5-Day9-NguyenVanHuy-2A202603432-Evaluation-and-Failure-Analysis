@@ -1,0 +1,9 @@
+# Eval set, labels, specs and reports are hashed (eval_set_sha) and compared byte-for-byte with the
+# baseline. Keep them LF on every OS so a Windows checkout does not change the sha.
+*.jsonl text eol=lf
+*.json  text eol=lf
+*.csv   text eol=lf
+*.yaml  text eol=lf
+*.yml   text eol=lf
+*.py    text eol=lf
+*.md    text eol=lf

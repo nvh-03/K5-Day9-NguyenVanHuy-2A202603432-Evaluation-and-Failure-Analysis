@@ -1,0 +1,2 @@
+# Bonus only (not needed by CI): port graders to Inspect AI.
+inspect-ai==0.3.290
