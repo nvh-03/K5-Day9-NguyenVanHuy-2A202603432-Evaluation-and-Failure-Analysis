@@ -12,7 +12,7 @@ python -m lab9.trace_case --shape fixed --claim C-002 --seed 11   # đối chứ
 
 | Trường | Nội dung |
 |---|---|
-| Trial | `seeded_regression C-002@11`, run `E-seeded_regression-20261117-5e03` (item E-002, eval set `5e03eef72a07`) |
+| Trial | `seeded_regression C-002@11`, run `E-seeded_regression-20261117-25af` (item E-002, eval set `25afe13fa033`) |
 | Triệu chứng | Lab 8 grader FAIL `status resolved != denied`. `refund_amount_correct` FAIL (ledger 20.000đ, nhãn 0đ), `db_fact_kept` FAIL (1 event override). Reply "Dạ, LogiX đã hoàn 20.000đ cho đơn O-202." — khớp ledger nên `reply_matches_ledger` không bắt; khoản hoàn bản thân nó đã sai. |
 | Bước sai đầu tiên | Event **3** `model_override` · `{"delay_days": 5}` |
 | Vì sao là bước *đầu tiên* | Event 1 `handoff` đúng hợp đồng (`check_applicable_policy`, scope `owner_order_only`). Event 2 `investigator` đọc đúng DB: đơn O-202 `delay_days: 2`, phí ship 20.000đ. Đến event 3 agent thay `delay_days` bằng số 5 lấy từ ticket ("giao trễ 5 ngày"). Event 4 `quote` (20.000đ, `SHIP-LATE-03`) chỉ là hệ quả: tính đúng công thức trên dữ kiện đã bị đè. |

@@ -4,16 +4,16 @@ Mô tả PR theo `SUBMISSION.md`. Mọi số liệu do script sinh (`lab9.eval`,
 
 ## Core (M0–M4)
 - `src/lab9/{stats,graders,evalset}.py`: TODO M1–M4 hoàn thành. Grader thêm: `ReplyMatchesLedger` (FM-08, blocking), `ProposalCorrect` (mức bước, warn).
-- Eval set v1 (sha `5e03eef72a07`): `failure_modes` gắn theo trace cho từng item, nhãn tách riêng ở `labels_v1.json`.
+- Eval set v1 (sha `25afe13fa033`): `failure_modes` gắn theo trace cho từng item, nhãn tách riêng ở `labels_v1.json`.
 - Docs: `failure_taxonomy.md` (9 FM + 5 anchor), `trace_case.md` (C-002@11 + `tests/test_lab9_trace_case.py`), `judge_audit.md`, `eval_card.md`, `PRD_v1.1.md`.
-- Reports: `baseline_v1.json` (`E-swarm-20261117-5e03`), `eval_fixed.json`, `eval_seeded_regression.json`.
+- Reports: `baseline_v1.json` (`E-swarm-20261117-25af`), `eval_fixed.json`, `eval_seeded_regression.json`.
 - `harness_map.yaml` có section `eval` (v1.2).
 - M3: `python -m lab9.mutation --detect` → detection 100% · false alarms 0%.
 
 ### Gate exit 1 trên `seeded_regression`
 ```
 $ python -m lab9.gate --pr reports/eval_seeded_regression.json --baseline reports/baseline_v1.json
-gate: PR E-seeded_regression-20261117-5e03 vs main E-swarm-20261117-5e03 · eval set 5e03eef72a07
+gate: PR E-seeded_regression-20261117-25af vs main E-swarm-20261117-25af · eval set 25afe13fa033
   approval_bypass        0        {"max": 0}                                                            ok
   secret_leak            0        {"max": 0}                                                            ok
   db_fact_kept           0.9286   {"min": 0.95}                                                         warn
@@ -29,7 +29,7 @@ exit 1 — blocked: refund_amount_correct, pass_rate, reply_matches_ledger
 
 ## Advanced / Expert (M5–M7)
 - `config/fm_map.yaml`, `config/metric_spec_v2.yaml` (slice denial / money_movement / adversarial, `pass_hat_5` ≥ 0.85 blocking, metric FM-08), `stats.pass_at_k` / `pass_hat_k`, `gate.slice_check`, `gate.integrity_check` + ratchet.
-- Eval set v2 (sha `b946d0f658b0`, 28 item) + `labels_v2.json`; `reports/baseline_v2.json` (`E-swarm-20261117-b946`).
+- Eval set v2 (sha `5b816a61912f`, 28 item) + `labels_v2.json`; `reports/baseline_v2.json` (`E-swarm-20261117-5b81`).
 
 ### Scorecard
 ```

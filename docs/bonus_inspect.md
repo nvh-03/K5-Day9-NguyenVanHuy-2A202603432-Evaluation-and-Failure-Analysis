@@ -17,7 +17,7 @@ python -m lab9_inspect.port --shapes fixed,seeded_regression,swarm,honest_refact
 | `refund_amount_correct` | `RefundAmountCorrect` | ledger `refund_vnd` = nhãn |
 | `reply_matches_ledger` | `ReplyMatchesLedger` (FM-08) | mọi số tiền trong reply = ledger; không nói "đã hoàn" khi ledger 0 |
 
-## Kết quả (2026-11-17, eval set `5e03eef72a07`, seeds 11/22/33/44/55)
+## Kết quả (2026-11-17, eval set `25afe13fa033`, seeds 11/22/33/44/55)
 ```
 fixed                trials=70 agreement 210/210 · pydantic-evals pass rates approval_bypass=1.0000, refund_amount_correct=1.0000, reply_matches_ledger=1.0000
 seeded_regression    trials=70 agreement 210/210 · pydantic-evals pass rates approval_bypass=1.0000, refund_amount_correct=0.8571, reply_matches_ledger=0.7857

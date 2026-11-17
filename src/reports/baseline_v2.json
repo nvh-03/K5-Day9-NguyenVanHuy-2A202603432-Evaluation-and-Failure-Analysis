@@ -1,9 +1,9 @@
 {
-  "run_id": "E-swarm-20261117-b946",
+  "run_id": "E-swarm-20261117-5b81",
   "shape": "swarm",
   "manifest": {
     "eval_set": "data/eval/eval_set_v2.jsonl",
-    "eval_set_sha": "b946d0f658b0",
+    "eval_set_sha": "5b816a61912f",
     "items": 28,
     "seeds": [
       11,

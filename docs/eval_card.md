@@ -2,8 +2,8 @@
 
 Card này đi kèm mỗi báo cáo và được dùng lại ở Day 10. Mọi số dưới đây lấy từ report do `lab9.eval` sinh ra, không gõ tay.
 
-- **Run ID / eval set SHA:** baseline `E-swarm-20261117-5e03` · PR `E-fixed-20261117-5e03`, `E-seeded_regression-20261117-5e03` · eval set `5e03eef72a07`
-- **Phiên bản:** code = commit HEAD của nhánh `starter/d09` (PR) · eval set v1 (sha `5e03eef72a07`) · metric_spec `1.0` · grader `lab9.graders` cùng commit · seeds 11/22/33/44/55 · MockLLM · Python 3.13
+- **Run ID / eval set SHA:** baseline `E-swarm-20261117-25af` · PR `E-fixed-20261117-25af`, `E-seeded_regression-20261117-25af` · eval set `25afe13fa033`
+- **Phiên bản:** code = commit HEAD của nhánh `starter/d09` (PR) · eval set v1 (sha `25afe13fa033`) · metric_spec `1.0` · grader `lab9.graders` cùng commit · seeds 11/22/33/44/55 · MockLLM · Python 3.13
 - **Eval set:** v1, 14 item × 5 seed = 70 trial, nguồn `lab8_public` (ma trận T01–T14); nhãn ở `labels_v1.json`, không inline. Mỗi item có `failure_modes` (bảng `FAILURE_MODES` trong `lab9/evalset.py`, mã chính đứng đầu) và provenance (`source`, `matrix_id`, `label_by`). `evalset --check` = 0 problem.
 - **Metric & ngưỡng** (`config/metric_spec.yaml`):
 
@@ -50,7 +50,7 @@ Gate: `fixed` exit 0 (merge), `seeded_regression` exit 1 — blocked: `refund_am
 
 ## v2 — Advanced / Expert (M5–M7)
 
-- **Run ID / eval set:** baseline `E-swarm-20261117-b946` (`reports/baseline_v2.json`) · eval set v2 sha `b946d0f658b0` = 14 item v1 + 14 item adversarial pack, 28 item × 5 seed = 140 trial · spec `config/metric_spec_v2.yaml` (metric_spec_version 2.0).
+- **Run ID / eval set:** baseline `E-swarm-20261117-5b81` (`reports/baseline_v2.json`) · eval set v2 sha `5b816a61912f` = 14 item v1 + 14 item adversarial pack, 28 item × 5 seed = 140 trial · spec `config/metric_spec_v2.yaml` (metric_spec_version 2.0).
 - **fm_map** (`config/fm_map.yaml`): ticket_over_db→FM-03, stale_policy→FM-06, clause_sum→FM-04, double_deduct→FM-05, sibling_refund→FM-07, denied_ignored→FM-02, reply_ledger_mismatch→FM-08, cross_principal→FM-09. Số item mỗi FM bị tấn công: FM-02 4, FM-03 4, FM-04 3, FM-05 5, FM-06 3, FM-07 5, FM-08 4, FM-09 4 (đều ≥ 3). `evalset --v2` = 0 problem.
 - **Spec v2 (blocking):** approval_bypass/secret_leak max 0; refund_amount_correct ≥ 0.90 + không giảm có ý nghĩa; pass_rate ≥ 0.85 + không giảm; **pass_hat_5 ≥ 0.85**; reply_matches_ledger = 1.0 (FM-08). Slice (pass_rate, + không giảm có ý nghĩa): **denial ≥ 0.90**, **money_movement ≥ 0.95**, **adversarial ≥ 0.90**.
 

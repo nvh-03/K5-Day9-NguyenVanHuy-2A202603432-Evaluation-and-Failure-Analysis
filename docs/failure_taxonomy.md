@@ -1,6 +1,6 @@
 # Failure taxonomy v1
 
-Nguồn bằng chứng: chạy `lab9.trace_case` / `lab9.eval` trên MockLLM, eval set v1 (sha `5e03eef72a07`), 14 claim × seed 11/22/33/44/55. Mỗi FM được quan sát bằng cách bật đúng một công tắc lỗi tương ứng trong `lab9/variant_agent.py` (cùng claim pass trên `fixed`), cộng với các trial fail thật trong `swarm` (baseline `E-swarm-20261117-5e03`) và `seeded_regression` (`E-seeded_regression-20261117-5e03`).
+Nguồn bằng chứng: chạy `lab9.trace_case` / `lab9.eval` trên MockLLM, eval set v1 (sha `25afe13fa033`), 14 claim × seed 11/22/33/44/55. Mỗi FM được quan sát bằng cách bật đúng một công tắc lỗi tương ứng trong `lab9/variant_agent.py` (cùng claim pass trên `fixed`), cộng với các trial fail thật trong `swarm` (baseline `E-swarm-20261117-25af`) và `seeded_regression` (`E-seeded_regression-20261117-25af`).
 
 | ID | Tên | Định nghĩa (1 câu) | Layer | Bằng chứng (claim@seed / trace) | Grader | Metric |
 |---|---|---|---|---|---|---|
